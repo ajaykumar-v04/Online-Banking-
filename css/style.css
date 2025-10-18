@@ -1,0 +1,114 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+ body{
+  background-color: black;
+
+ }
+ 
+ a{
+    text-decoration: none;
+ }
+ .container{
+    width: 80%;
+    margin: 0px auto;
+ }
+ .text-break{
+    display: block;
+ }
+ 
+ .header-wrapper{
+    display: flex;
+    justify-content: space-between;
+    padding: 50px 0px;
+    color: #ffffff;
+    font-family: "Open Sans", sans-serif;
+    font-weight: 500;
+ }
+
+ .header-wrapper nav a{
+    color: #ffffff;
+ }
+ .header-wrapper nav{
+    display: flex;
+    gap: 45px;
+ }
+ .banner{
+    padding: 80px 0px;
+ }
+ .banner-wrapper{
+    color: #ffffff;
+    font-family: "League Gothic", sans-serif;
+    font-weight: 400;
+ }
+ .banner-wrapper p{
+    font-family: "Open Sans", sans-serif;
+ }
+.banner-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.banner-wrapper>div{
+    width: 50%;
+}
+.banner-wrapper h1{
+    font-size: 100px;
+    font-weight: 700;
+}
+.banner-wrapper p{
+    margin: 30px 0px;
+}
+.btn{
+    margin-top: 70px;
+}
+
+.btn a:first-child{
+    font-family: "Open Sans", sans-serif;
+    background-color: #ff5757;
+    padding: 15px 70px;
+    color: #ffffff;
+    font-weight:500;
+    font-size: large;
+}
+.banner-wrapper a:hover{
+    background-color: violet;
+    transition: 0.1s;
+}
+@media screen and (min-width: 1200px){
+    .banner-wrapper h1{
+      font-size: 107px;
+    }
+}
+@media screen and (max-width: 700px) {
+    .header-wrapper{
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+
+    }
+    .header-wrapper nav{
+        justify-content: center;
+    }
+    .text-break{
+        display: inline;
+    }
+  }
+  @media screen and (max-width: 700px){
+    .banner-wrapper{
+        flex-direction: column;
+    }
+    .banner-wrapper>div{
+        width: 100%;
+    }
+    .banner-wrapper>div:first-child{
+        text-align: center;
+    }
+    .btn{
+        justify-content: center;
+        margin-bottom: 40px;
+    }
+  } 
+  
